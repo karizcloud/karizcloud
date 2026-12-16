@@ -35,10 +35,10 @@ AI-powered credit intelligence platform that converts alternative financial data
 
 **Repository →** https://github.com/karizcloud/HackMax-TrustMetric.git
 
-### Language Creeper
-Flutter-based language learning app with adaptive lesson sequencing that adjusts pacing to individual performance instead of a fixed curriculum, plus real-time progress tracking.
+### DevCollab
+DevCollab is a full-stack developer collaboration platform where developers can share project ideas, discover projects, find teammates, and collaborate through project applications and task management.
 
-**Repository →** https://github.com/karizcloud/LanguageCreeper.git
+**Repository →**https://github.com/karizcloud/DevCollab.git
 
 ### ResourceBridge
 Web application connecting NGOs with resource providers, streamlining how organizations find and coordinate support for the communities they serve.
